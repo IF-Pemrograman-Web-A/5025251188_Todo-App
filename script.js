@@ -1,5 +1,4 @@
 const alamatapi = "api/v1/todos";
-const kunciapi = "mytodo-5025251188";
 
 let aliran = null;
 let idedit = 0;
@@ -401,7 +400,7 @@ async function nyalakankamera() {
     tulispesan("Kamera menyala, silakan tekan Ambil Foto.");
   } catch (error) {
     console.error("Kamera gagal dibuka:", error);
-    tulispesan("Kamera tidak bisa dibuka. Pastikan halaman dibuka lewat localhost.");
+    tulispesan("Kamera tidak bisa dibuka. Pastikan halaman dibuka lewat https atau localhost.");
   }
 }
 

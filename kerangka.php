@@ -75,6 +75,9 @@
   <p>Pemrograman Web A</p>
 </footer>
 
+<script>
+  const kunciapi = "<?php echo $env['API_KEY']; ?>";
+</script>
 <script src="script.js"></script>
 
 </body>
