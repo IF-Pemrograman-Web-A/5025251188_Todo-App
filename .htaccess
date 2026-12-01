@@ -1,0 +1,9 @@
+<Files ".env">
+  Require all denied
+</Files>
+
+<FilesMatch "\.sql$">
+  Require all denied
+</FilesMatch>
+
+RedirectMatch 404 /\.git
